@@ -18,7 +18,7 @@ The dataset archives contain the Bremen and Bochum images used in this workspace
 | Vehicle annotation agreement | [Table](runs/automatic_caption_grading/vehicle_agreement_table.png), [graph](runs/automatic_caption_grading/vehicle_agreement_graph.png) |
 | Methods, detailed scores and provenance | [Policy report](runs/policy_comparison/report.txt), [deadline assessment](runs/policy_comparison/deadline_assessment.json), [grading report](runs/automatic_caption_grading/report.txt), [scene metadata](data/experiment_scenes_50/metadata.json) |
 
-After extracting the release archives, open `data/experiment_scenes_50/index.html` locally to review all fifty scenes with their images, object boxes, journal entries and quality measurements.
+For scene review only, extract [dataset part 4, about 297 MiB](https://github.com/LoganFlaherty/SQAIR/releases/download/v1.0.0/SQAIR_dataset_04.zip) into the source folder and open `data/experiment_scenes_50/index.html` locally. That archive contains the complete fifty scene browser with images, object boxes, journal entries and quality measurements. The model and training archives are not needed for viewing the saved reviews.
 
 The prototype evaluation uses fifty scenes from four driving sequences. Four counterbalanced repetitions compare the small model, large model, adaptive routing with quality screening and adaptive routing without quality screening. All 800 recorded attempts finished within one second, with a maximum of 983.2 milliseconds.
 
