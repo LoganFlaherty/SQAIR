@@ -1,8 +1,5 @@
 __pycache__/
-.venv/
 .pytest_cache/
-.ruff_cache/
-.publish_work/
 data/*
 !data/experiment_scenes_50/
 data/experiment_scenes_50/*
@@ -10,16 +7,4 @@ data/experiment_scenes_50/*
 !data/experiment_scenes_50/metadata.json
 models/
 lit/
-runs/*
-!runs/caption_study/
-!runs/policy_comparison/
-runs/policy_comparison/*
-!runs/policy_comparison/*.png
-!runs/policy_comparison/report.json
-!runs/policy_comparison/report.txt
-!runs/policy_comparison/deadline_assessment.json
-!runs/automatic_caption_grading/
-runs/automatic_caption_grading/*
-!runs/automatic_caption_grading/*.png
-!runs/automatic_caption_grading/report.json
-!runs/automatic_caption_grading/report.txt
+runs/
