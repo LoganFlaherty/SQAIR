@@ -1,0 +1,34 @@
+{
+  "method": "retrospective_saved_timing_comparison",
+  "source_report_sha256": "59f6f89e5f8e96f9584e69057871dbaca963efeb4567b4884d952585dcce61b5",
+  "recorded_deadline_ns": 1200000000,
+  "target_deadline_ns": 1000000000,
+  "attempts": 800,
+  "over_target": 0,
+  "maximum_ns": 983203400,
+  "minimum_margin_ns": 16796600,
+  "policies": {
+    "small_only": {
+      "attempts": 200,
+      "over_target": 0,
+      "maximum_ns": 723138600
+    },
+    "large_only": {
+      "attempts": 200,
+      "over_target": 0,
+      "maximum_ns": 796231300
+    },
+    "adaptive_without_quality": {
+      "attempts": 200,
+      "over_target": 0,
+      "maximum_ns": 891976900
+    },
+    "adaptive": {
+      "attempts": 200,
+      "over_target": 0,
+      "maximum_ns": 983203400
+    }
+  },
+  "fresh_inference_performed_for_assessment": false,
+  "meaning": "All original measured attempts completed within one second. Original policy journals and result scores are unchanged. The new limit is assessed retrospectively from those recorded times. Routing and signal recovery may behave differently at the tighter configured deadline. This is not a fresh policy comparison under the new setting."
+}

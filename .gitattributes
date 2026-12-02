@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json -text
+*.jsonl -text
+*.txt -text
+*.png binary
+*.npz binary
+*.pt binary
+*.safetensors binary

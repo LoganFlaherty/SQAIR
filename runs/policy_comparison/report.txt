@@ -1,0 +1,33 @@
+Traffic journal policy comparison.
+
+50 development scenes across 4 driving sequences. 4 repetitions and 200 measured attempts per policy. Observation deadline 1.2 seconds.
+
+Fresh serial inference through the shared footage worker. Four repetitions counterbalance policy position and immediate order. The original scene order is identical for every policy. Timings include decode, original PNG storage, IPC, processing and provisional payload writing. Initialization and warmup precede timing. Identical frame exports are shared after each measured run, outside observation timing.
+
+The fastest mean runtime was Small only. The quality policy added 32.87 milliseconds per observation on average relative to adaptive routing without quality.
+
+Human caption reviews completed. 0 of 50.
+
+Small only.
+Mean latency 546.96 milliseconds. P95 latency 657.60 milliseconds. Maximum latency 723.14 milliseconds.
+Published 200 of 200 attempts. Larger model calls 0. Escalations 0. Quality abstentions 0. Deadline misses 0.
+Reference verified signal color precision 82.76 percent. Correct color recall 25.62 percent. Correct reported colors 288 of 348. Resolved reference lights 1124.
+
+Large only.
+Mean latency 604.54 milliseconds. P95 latency 716.49 milliseconds. Maximum latency 796.23 milliseconds.
+Published 200 of 200 attempts. Larger model calls 200. Escalations 0. Quality abstentions 0. Deadline misses 0.
+Reference verified signal color precision 82.76 percent. Correct color recall 25.62 percent. Correct reported colors 288 of 348. Resolved reference lights 1124.
+
+Adaptive with quality.
+Mean latency 682.57 milliseconds. P95 latency 878.72 milliseconds. Maximum latency 983.20 milliseconds.
+Published 184 of 200 attempts. Larger model calls 107. Escalations 107. Quality abstentions 16. Deadline misses 0.
+Reference verified signal color precision 81.48 percent. Correct color recall 23.49 percent. Correct reported colors 264 of 324. Resolved reference lights 1124.
+
+Adaptive without quality.
+Mean latency 649.70 milliseconds. P95 latency 817.49 milliseconds. Maximum latency 891.98 milliseconds.
+Published 200 of 200 attempts. Larger model calls 112. Escalations 112. Quality abstentions 0. Deadline misses 0.
+Reference verified signal color precision 82.76 percent. Correct color recall 25.62 percent. Correct reported colors 288 of 348. Resolved reference lights 1124.
+
+These fifty scenes informed development and quality thresholds. Four repeated attempts per scene are not four independent driving trials. Signal metrics compare published resolved colors with all DTLD reference lights at IoU 0.3. Missed and withheld signals remain in recall denominators. Vehicle factual accuracy and caption usefulness require explicit human reviews. No factual verdicts are inferred from model confidence. The experimental gate is unchanged.
+
+Current runtime deadline. One second. All 800 original recorded times are below this limit, with a maximum of 983.2034 milliseconds and a minimum margin of 16.7966 milliseconds. The original run setting was 1.2 seconds. This is a retrospective assessment of saved timing. A fresh policy comparison at one second is not claimed.

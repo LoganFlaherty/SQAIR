@@ -1,0 +1,15 @@
+{
+  "data_root": "C:\\Users\\Logan\\Documents\\NLP\\sqair\\data",
+  "train_labels": "C:\\Users\\Logan\\Documents\\NLP\\sqair\\data\\DTLD_Labels_v2.0\\v2.0\\DTLD_train.json",
+  "test_labels": "C:\\Users\\Logan\\Documents\\NLP\\sqair\\data\\DTLD_Labels_v2.0\\v2.0\\DTLD_test.json",
+  "seed": 5037,
+  "pilot_count": 8,
+  "development_count": 48,
+  "test_count": 180,
+  "review_count": 75,
+  "extreme_count": 20,
+  "max_size": [
+    1024,
+    512
+  ]
+}

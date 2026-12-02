@@ -1,0 +1,91 @@
+Automatic caption grading.
+
+Prototype evaluation on fifty scenes. Automatic grading verifies traffic light claims against independent DTLD annotations. Vehicle positions, size flags and ordering are scored for agreement with automatic training annotations. Independent vehicle and whole caption correctness remain unverified.
+
+Match published resolved traffic light claims to independent DTLD reference boxes at IoU 0.3. Compare the matched signal states. Unknown reference states and unmatched detections remain unverified. Missed and withheld reference lights remain in recall denominators. A contradicted signal claim fails that labelled fact. No complete caption receives an automatic factual pass without independent vehicle references.
+
+Scene grade counts count each image once. Signal claim totals include all four measured repetitions of the same fifty images.
+
+Small only.
+Reference confirmed signal colors. 288 of 348. Verified precision 82.76 percent. Correct color recall 25.62 percent.
+Reported signal colors match. 30 unique scenes.
+Incorrect signal color. 2 unique scenes.
+Unverified signal claim. 12 unique scenes.
+No resolved signal claims. 6 unique scenes.
+Abstained. 0 unique scenes.
+Varies by repetition. 0 unique scenes.
+
+Vehicle agreement with automatic training annotations.
+Scorable clauses. 660. Compared published clauses. 660. Missing clauses. 0.
+Unique scorable vehicles. 165. Counts above include four repetitions of the fifty scenes.
+Unscored instances outside the frozen annotation filter. 28.
+Position. 560 matching of 660 compared. Published agreement 84.85 percent.
+Risk. 608 matching of 660 compared. Published agreement 92.12 percent.
+Ahead of. 604 matching of 660 compared. Published agreement 91.52 percent.
+Position and risk. 536 matching of 660 compared. Published agreement 81.21 percent.
+All vehicle fields. 488 matching of 660 compared. Published agreement 73.94 percent.
+Positive relations. 0 matching of 56 expected. 0 reported.
+
+Large only.
+Reference confirmed signal colors. 288 of 348. Verified precision 82.76 percent. Correct color recall 25.62 percent.
+Reported signal colors match. 30 unique scenes.
+Incorrect signal color. 2 unique scenes.
+Unverified signal claim. 12 unique scenes.
+No resolved signal claims. 6 unique scenes.
+Abstained. 0 unique scenes.
+Varies by repetition. 0 unique scenes.
+
+Vehicle agreement with automatic training annotations.
+Scorable clauses. 660. Compared published clauses. 660. Missing clauses. 0.
+Unique scorable vehicles. 165. Counts above include four repetitions of the fifty scenes.
+Unscored instances outside the frozen annotation filter. 28.
+Position. 572 matching of 660 compared. Published agreement 86.67 percent.
+Risk. 604 matching of 660 compared. Published agreement 91.52 percent.
+Ahead of. 604 matching of 660 compared. Published agreement 91.52 percent.
+Position and risk. 536 matching of 660 compared. Published agreement 81.21 percent.
+All vehicle fields. 492 matching of 660 compared. Published agreement 74.55 percent.
+Positive relations. 0 matching of 56 expected. 0 reported.
+
+Adaptive with quality.
+Reference confirmed signal colors. 264 of 324. Verified precision 81.48 percent. Correct color recall 23.49 percent.
+Reported signal colors match. 26 unique scenes.
+Incorrect signal color. 2 unique scenes.
+Unverified signal claim. 12 unique scenes.
+No resolved signal claims. 6 unique scenes.
+Abstained. 4 unique scenes.
+Varies by repetition. 0 unique scenes.
+
+Vehicle agreement with automatic training annotations.
+Scorable clauses. 660. Compared published clauses. 644. Missing clauses. 16.
+Unique scorable vehicles. 165. Counts above include four repetitions of the fifty scenes.
+Unscored instances outside the frozen annotation filter. 28.
+Position. 568 matching of 644 compared. Published agreement 88.20 percent.
+Risk. 589 matching of 644 compared. Published agreement 91.46 percent.
+Ahead of. 588 matching of 644 compared. Published agreement 91.30 percent.
+Position and risk. 533 matching of 644 compared. Published agreement 82.76 percent.
+All vehicle fields. 493 matching of 644 compared. Published agreement 76.55 percent.
+Positive relations. 0 matching of 56 expected. 0 reported.
+
+Adaptive without quality.
+Reference confirmed signal colors. 288 of 348. Verified precision 82.76 percent. Correct color recall 25.62 percent.
+Reported signal colors match. 30 unique scenes.
+Incorrect signal color. 2 unique scenes.
+Unverified signal claim. 12 unique scenes.
+No resolved signal claims. 6 unique scenes.
+Abstained. 0 unique scenes.
+Varies by repetition. 0 unique scenes.
+
+Vehicle agreement with automatic training annotations.
+Scorable clauses. 660. Compared published clauses. 660. Missing clauses. 0.
+Unique scorable vehicles. 165. Counts above include four repetitions of the fifty scenes.
+Unscored instances outside the frozen annotation filter. 28.
+Position. 584 matching of 660 compared. Published agreement 88.48 percent.
+Risk. 604 matching of 660 compared. Published agreement 91.52 percent.
+Ahead of. 604 matching of 660 compared. Published agreement 91.52 percent.
+Position and risk. 548 matching of 660 compared. Published agreement 83.03 percent.
+All vehicle fields. 508 matching of 660 compared. Published agreement 76.97 percent.
+Positive relations. 0 matching of 56 expected. 0 reported.
+
+Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.
+
+Published agreement excludes withheld clauses. Matching over all targets counts withheld clauses as missing. Boxes outside the original annotation filter are unscored.

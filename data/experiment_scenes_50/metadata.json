@@ -1,0 +1,342 @@
+{
+  "schema": 1,
+  "source_observations_sha256": "f93277991ab3d693f1d6f4e5caee42919a3ef6ce0cccd5f41815633f752c37b1",
+  "source_policy_report_sha256": "59f6f89e5f8e96f9584e69057871dbaca963efeb4567b4884d952585dcce61b5",
+  "observations": 50,
+  "sequences": 4,
+  "ordering": "The existing fifty scene review order is preserved.",
+  "local_fitting_excluded": true,
+  "fitting": {
+    "journal_review50": {
+      "train": {
+        "images": 1080,
+        "sequences": 58
+      },
+      "validation": {
+        "images": 0,
+        "sequences": 0
+      }
+    },
+    "journal_escalation": {
+      "train": {
+        "images": 860,
+        "sequences": 45
+      },
+      "validation": {
+        "images": 220,
+        "sequences": 13
+      }
+    }
+  },
+  "quality_calibration_scenes": 50,
+  "evaluation_role": "prototype_evaluation",
+  "independent_test_claim_supported": false,
+  "notice": "Prototype evaluation on fifty scenes. Automatic grading verifies traffic light claims against independent DTLD annotations. Vehicle positions and risk flags have no independent reference labels, so whole caption correctness remains unverified.",
+  "automatic_verification": "Independent reference checks cover traffic light colors. Vehicle position, traffic flow and visual conflict flags lack independent reference labels. Matching automatic training targets would measure teacher agreement.",
+  "scene_assignments": [
+    {
+      "scene_number": 1,
+      "role": "experiment",
+      "observation_id": "dd2d192876c7ec69ee61046cecb23335b6278eb680a2180ef491fd7db0cf017a",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 2,
+      "role": "experiment",
+      "observation_id": "62f2cd431e83a29d8b7007f4728b0458dee2e98dc904d80d9a58aedcdde38f6e",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 3,
+      "role": "experiment",
+      "observation_id": "3240e6199ca6b2b079a50fef6cc238cc824ecbc965d41d67a86f027fc566d34c",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 4,
+      "role": "experiment",
+      "observation_id": "1bf8fdd4b52b6d2c4b062e62a864b9f6a1d8ab5d4a748bee49a6f535d5673b15",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-01"
+    },
+    {
+      "scene_number": 5,
+      "role": "experiment",
+      "observation_id": "f50628ae18121816e4cc42eb6850ff7f4112bc66497bef2fcd74ecd08d2c216a",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 6,
+      "role": "experiment",
+      "observation_id": "8100085b3dada57679bb315aefe15c708bcf2be59565ce03e9e425c503519d7e",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 7,
+      "role": "experiment",
+      "observation_id": "8c8fb5ee09a9ebb7feb88a6ec64812f106f084d1dd04c7a07327222976f9d2fe",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 8,
+      "role": "experiment",
+      "observation_id": "25bc1f8c82efa68991fe24c4d17514c86978cfb7702a79344ecf2cbaa1e6e4ee",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 9,
+      "role": "experiment",
+      "observation_id": "ec4510bb1a540dc023d90f610c442705b2290a8c149391c78dbc643a1ad743dc",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 10,
+      "role": "experiment",
+      "observation_id": "485a82d34afa67417fb1588c69fb41e3b7d59c6b99b36222b9736b46563b85d3",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 11,
+      "role": "experiment",
+      "observation_id": "e02195aa9baad8ecb170c7e8e9eb2ef539ffa3d33fe52c58f25efc43f9f58956",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 12,
+      "role": "experiment",
+      "observation_id": "ce5c9bb6652fe80aa08b654e97ec3bc4a3b37145ad60b204abe6139ccb1c990b",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 13,
+      "role": "experiment",
+      "observation_id": "41cdcb760e7aeed64056185b53469dc041bcd7e896776b83d3aa3ffd05eaa4cd",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 14,
+      "role": "experiment",
+      "observation_id": "b45ef52853015483edfe382f5b5e93838e7167b1fb68f9d4892fac1667a101d8",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 15,
+      "role": "experiment",
+      "observation_id": "977be14fd6c738bebb268222a99486bcbdad1135c0c0d2d995c88fe89fe22ddc",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 16,
+      "role": "experiment",
+      "observation_id": "5d636fc4e9b2663d18c662326a776a5de4c1320f9bc5036edc78778f7784dc3e",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-01"
+    },
+    {
+      "scene_number": 17,
+      "role": "experiment",
+      "observation_id": "622c87b6ffe99f56fa15b08de690328d375fec43cb5d33e2504bd7dcae4f065c",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 18,
+      "role": "experiment",
+      "observation_id": "cc1b4d3c098e78059da3194d9e239280ea174845d98eaba00f63d2b592957623",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 19,
+      "role": "experiment",
+      "observation_id": "4b8b0cf5c6522ba1f34cfe93eca39c92c55bccb34d26828831119ab27af6093d",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 20,
+      "role": "experiment",
+      "observation_id": "551a0c9ecee482dc2dc2427bee58c0fca2eb1404a49d8e494d0b623c4477a1d8",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-01"
+    },
+    {
+      "scene_number": 21,
+      "role": "experiment",
+      "observation_id": "73aabe92ee17f356887d466fa43402e11b00d38565eed873b00719d8db97371d",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-01"
+    },
+    {
+      "scene_number": 22,
+      "role": "experiment",
+      "observation_id": "cc1cd6a31dd216722840e5bf8cfbad288a50dcceaff82b5333099934182f9ce0",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 23,
+      "role": "experiment",
+      "observation_id": "c0537f7ad2dc1b27f61ce22c6f86516d49334ab04baa41773d185c6e184946d5",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 24,
+      "role": "experiment",
+      "observation_id": "3352777d0a73c93ea98b956e4e1023c738e5588f5cb3f9d982dd4502d695c7f0",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 25,
+      "role": "experiment",
+      "observation_id": "d34052d7fabeb1af5e326bc37fb8530fa095d3136ba3b974bd57e9e80aa22451",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 26,
+      "role": "experiment",
+      "observation_id": "b5919a41609c9aeeb7d006f7a3fb9a031ae14150f23f44c5191214d4581f8fbe",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 27,
+      "role": "experiment",
+      "observation_id": "861fa460d7fba1207204998ac9063b98200c98aa6a2519177d240421f155369d",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 28,
+      "role": "experiment",
+      "observation_id": "ddd21d8916de441a8c25539ae33aba6bec81b433edad56d48655886e2ca3436c",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 29,
+      "role": "experiment",
+      "observation_id": "d1ca3225f62519cb82e9f38f4bbafcab6596e85d01c320394d388ba07d7d86bf",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 30,
+      "role": "experiment",
+      "observation_id": "5351387475dc13c3956f951272a98ff76fd255b2f8daca651809ab01f7d93d91",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 31,
+      "role": "experiment",
+      "observation_id": "448480b24882d967884a5099332d3ce84b78b5cb7283ec0a468c2fcc793666d7",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 32,
+      "role": "experiment",
+      "observation_id": "c329272ec89d93173746fc7fbb1ccf24d8dce9f6e1665f2529bdc5f920c64f92",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 33,
+      "role": "experiment",
+      "observation_id": "28256691e8b318a7d5eda48f4620dd3b743bcc03aa5fa6653d157e483c3e053c",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 34,
+      "role": "experiment",
+      "observation_id": "6f49f970fa41a5a417a78b9dd2718a441250b4a0cece5fa48da7f15b2c6106ad",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 35,
+      "role": "experiment",
+      "observation_id": "bb7899efa981ca11b70eafee719e5a6f842b9d07156d599d12a54b838f8f690f",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 36,
+      "role": "experiment",
+      "observation_id": "bbdcbf6013e870105c75e01d3c566bee988235e0e35fb974c4310e353fe77c55",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 37,
+      "role": "experiment",
+      "observation_id": "7cdb2368b9f2042e0ae820e63db77f1d9a0bda8dccbdd818726e17c70096167d",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 38,
+      "role": "experiment",
+      "observation_id": "dec4ef3e6d34b223191fa0ec2cb078200b9bee107180576a22c07a500bf6020d",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 39,
+      "role": "experiment",
+      "observation_id": "46315d53210c975c4f6c6b43c8dbb1381615c351516db7b36aa8a731cac52aa0",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 40,
+      "role": "experiment",
+      "observation_id": "76f16c5a5a4dc6ae2a41e31fff70f3641c058264c5c0199b267431bfd2421e89",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 41,
+      "role": "experiment",
+      "observation_id": "d6aa655082d0b52c24c3843eac7929fbfe29c722938443ba340eaa3af57fbfb9",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 42,
+      "role": "experiment",
+      "observation_id": "6e4247a4a3cf86b58f025320d655d201a22b752db3aafc696141e1287c6d0c07",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-01"
+    },
+    {
+      "scene_number": 43,
+      "role": "experiment",
+      "observation_id": "a5be36888934d59f6197d5a0fbc52983ff5ad5e49bf9e4fe29585961319209d3",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 44,
+      "role": "experiment",
+      "observation_id": "34293819e7eda7ab9dd6e5c73e04d81d6949d57f5a4475e145bc3005659ad9e1",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 45,
+      "role": "experiment",
+      "observation_id": "40e558ada70d9b13033bceb8cc5dbcc10e1fc1acf7499a8442046943fc8965ca",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 46,
+      "role": "experiment",
+      "observation_id": "2efa91924054a25972476bad72d745150d910c73a25c4cd313d4608886a50563",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 47,
+      "role": "experiment",
+      "observation_id": "f446b1736cff458c12ed6864ad7d57277ab569c8727592cc9766710a9c746590",
+      "sequence_id": "Bochum/Bochum1/2015-04-21_17-33-47"
+    },
+    {
+      "scene_number": 48,
+      "role": "experiment",
+      "observation_id": "f632dc311d58d7afb5b867eef9118ec01852ab94faa9f2f61070f6041c0ecd30",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    },
+    {
+      "scene_number": 49,
+      "role": "experiment",
+      "observation_id": "5dfce680929b3ca3ba290aaebd94fcb48da5a3906597091b107cda761fea35f3",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-20-11"
+    },
+    {
+      "scene_number": 50,
+      "role": "experiment",
+      "observation_id": "406917f8ad275ea47721733b280fb5856dc4fc31b6d3f879f865f070689eb231",
+      "sequence_id": "Bremen/Bremen1/2015-04-18_18-07-07"
+    }
+  ],
+  "role": "experiment",
+  "images": 50,
+  "manifest_sha256": "72bc296bfec036fe78a4a77a7ecc4e768dc968e2e5521788697fd46346ee6909",
+  "predictions_sha256": "4b5fa33cde1204011a2f56a92975eb8652de164e86e6eabad9081c50f68c408e"
+}

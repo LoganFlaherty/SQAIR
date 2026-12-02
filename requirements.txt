@@ -1,0 +1,7 @@
+dtld-parsing @ git+https://github.com/julimueller/dtld_parsing.git@f9575de42a1951017db44fcf07584b4ef143b397
+numpy>=1.24
+Pillow>=10
+torch>=2.15.0
+torchvision>=0.21
+transformers==5.20.2
+matplotlib>=3.7

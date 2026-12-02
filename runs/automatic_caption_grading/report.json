@@ -1,0 +1,2969 @@
+{
+  "evaluation_role": "prototype_evaluation",
+  "unique_scenes": 50,
+  "measured_repetitions": 4,
+  "grading_input_sha256": "4b5fa33cde1204011a2f56a92975eb8652de164e86e6eabad9081c50f68c408e",
+  "source_policy_report_sha256": "59f6f89e5f8e96f9584e69057871dbaca963efeb4567b4884d952585dcce61b5",
+  "policies": {
+    "small_only": {
+      "attempts": 200,
+      "unique_scenes": 50,
+      "caption_grade_counts": {
+        "reported_signals_correct": 120,
+        "incorrect_signal_color": 8,
+        "partly_verifiable": 48,
+        "no_resolved_signal_claims": 24,
+        "abstained": 0
+      },
+      "unique_scene_grade_counts": {
+        "reported_signals_correct": 30,
+        "incorrect_signal_color": 2,
+        "partly_verifiable": 12,
+        "no_resolved_signal_claims": 6,
+        "abstained": 0,
+        "varies_by_repetition": 0
+      },
+      "reported_signal_colors": 348,
+      "reference_confirmed_colors": 288,
+      "resolved_reference_lights": 1124,
+      "reference_verified_precision": 0.8275862068965517,
+      "correct_color_recall": 0.25622775800711745,
+      "contradicted_signal_colors": 8,
+      "unverified_signal_colors": 52,
+      "whole_caption_pass_rate": null,
+      "vehicle_factual_accuracy": null,
+      "vehicle_teacher_agreement": {
+        "attempts": 200,
+        "target_vehicles": 660,
+        "compared_vehicles": 660,
+        "missing_vehicle_clauses": 0,
+        "vehicle_clause_coverage": 1.0,
+        "unscored_vehicle_instances": 28,
+        "unexpected_vehicle_instances": 0,
+        "status_counts": {
+          "agrees": 68,
+          "disagrees": 116,
+          "unscored": 4,
+          "partly_scored": 12
+        },
+        "fields": {
+          "position": {
+            "matching": 560,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.8484848484848485,
+            "matching_over_all_targets": 0.8484848484848485
+          },
+          "risk": {
+            "matching": 608,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.9212121212121213,
+            "matching_over_all_targets": 0.9212121212121213
+          },
+          "ahead_of": {
+            "matching": 604,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.9151515151515152,
+            "matching_over_all_targets": 0.9151515151515152
+          },
+          "position_and_risk": {
+            "matching": 536,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.8121212121212121,
+            "matching_over_all_targets": 0.8121212121212121
+          },
+          "all_vehicle_fields": {
+            "matching": 488,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.7393939393939394,
+            "matching_over_all_targets": 0.7393939393939394
+          }
+        },
+        "confusion": {
+          "position": {
+            "left": {
+              "left": 268,
+              "right": 0,
+              "front": 0,
+              "center": 12,
+              "missing": 0,
+              "invalid": 0
+            },
+            "right": {
+              "left": 0,
+              "right": 112,
+              "front": 0,
+              "center": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "front": {
+              "left": 8,
+              "right": 20,
+              "front": 48,
+              "center": 20,
+              "missing": 0,
+              "invalid": 0
+            },
+            "center": {
+              "left": 16,
+              "right": 24,
+              "front": 0,
+              "center": 132,
+              "missing": 0,
+              "invalid": 0
+            }
+          },
+          "risk": {
+            "none": {
+              "none": 436,
+              "merge": 12,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "merge": {
+              "none": 8,
+              "merge": 128,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "ram": {
+              "none": 8,
+              "merge": 24,
+              "ram": 44,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "proximity": {
+              "none": 0,
+              "merge": 0,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "relative_order": {
+          "expected_relations": 56,
+          "reported_scorable_relations": 0,
+          "matching_relations": 0,
+          "precision": null,
+          "recall": 0.0
+        },
+        "size_flags": {
+          "expected_flags": 212,
+          "reported_scorable_flags": 208,
+          "matching_flags": 172,
+          "precision": 0.8269230769230769,
+          "recall": 0.8113207547169812
+        },
+        "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+        "vehicle_factual_accuracy": null,
+        "unique_scenes": 50,
+        "unique_scorable_vehicle_instances": 165,
+        "unique_scene_status_counts": {
+          "agrees": 17,
+          "disagrees": 29,
+          "unscored": 1,
+          "partly_scored": 3
+        },
+        "per_repetition": {
+          "1": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "disagrees": 29,
+              "unscored": 1,
+              "partly_scored": 3
+            },
+            "fields": {
+              "position": {
+                "matching": 140,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8484848484848485,
+                "matching_over_all_targets": 0.8484848484848485
+              },
+              "risk": {
+                "matching": 152,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9212121212121213,
+                "matching_over_all_targets": 0.9212121212121213
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 122,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7393939393939394,
+                "matching_over_all_targets": 0.7393939393939394
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 67,
+                  "right": 0,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 28,
+                  "front": 0,
+                  "center": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 2,
+                  "right": 5,
+                  "front": 12,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 4,
+                  "right": 6,
+                  "front": 0,
+                  "center": 33,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 2,
+                  "merge": 32,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 2,
+                  "merge": 6,
+                  "ram": 11,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 52,
+              "matching_flags": 43,
+              "precision": 0.8269230769230769,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "2": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "disagrees": 29,
+              "unscored": 1,
+              "partly_scored": 3
+            },
+            "fields": {
+              "position": {
+                "matching": 140,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8484848484848485,
+                "matching_over_all_targets": 0.8484848484848485
+              },
+              "risk": {
+                "matching": 152,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9212121212121213,
+                "matching_over_all_targets": 0.9212121212121213
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 122,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7393939393939394,
+                "matching_over_all_targets": 0.7393939393939394
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 67,
+                  "right": 0,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 28,
+                  "front": 0,
+                  "center": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 2,
+                  "right": 5,
+                  "front": 12,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 4,
+                  "right": 6,
+                  "front": 0,
+                  "center": 33,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 2,
+                  "merge": 32,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 2,
+                  "merge": 6,
+                  "ram": 11,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 52,
+              "matching_flags": 43,
+              "precision": 0.8269230769230769,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "3": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "disagrees": 29,
+              "unscored": 1,
+              "partly_scored": 3
+            },
+            "fields": {
+              "position": {
+                "matching": 140,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8484848484848485,
+                "matching_over_all_targets": 0.8484848484848485
+              },
+              "risk": {
+                "matching": 152,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9212121212121213,
+                "matching_over_all_targets": 0.9212121212121213
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 122,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7393939393939394,
+                "matching_over_all_targets": 0.7393939393939394
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 67,
+                  "right": 0,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 28,
+                  "front": 0,
+                  "center": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 2,
+                  "right": 5,
+                  "front": 12,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 4,
+                  "right": 6,
+                  "front": 0,
+                  "center": 33,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 2,
+                  "merge": 32,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 2,
+                  "merge": 6,
+                  "ram": 11,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 52,
+              "matching_flags": 43,
+              "precision": 0.8269230769230769,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "4": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "disagrees": 29,
+              "unscored": 1,
+              "partly_scored": 3
+            },
+            "fields": {
+              "position": {
+                "matching": 140,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8484848484848485,
+                "matching_over_all_targets": 0.8484848484848485
+              },
+              "risk": {
+                "matching": 152,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9212121212121213,
+                "matching_over_all_targets": 0.9212121212121213
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 122,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7393939393939394,
+                "matching_over_all_targets": 0.7393939393939394
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 67,
+                  "right": 0,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 28,
+                  "front": 0,
+                  "center": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 2,
+                  "right": 5,
+                  "front": 12,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 4,
+                  "right": 6,
+                  "front": 0,
+                  "center": 33,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 2,
+                  "merge": 32,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 2,
+                  "merge": 6,
+                  "ram": 11,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 52,
+              "matching_flags": 43,
+              "precision": 0.8269230769230769,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          }
+        }
+      }
+    },
+    "large_only": {
+      "attempts": 200,
+      "unique_scenes": 50,
+      "caption_grade_counts": {
+        "reported_signals_correct": 120,
+        "incorrect_signal_color": 8,
+        "partly_verifiable": 48,
+        "no_resolved_signal_claims": 24,
+        "abstained": 0
+      },
+      "unique_scene_grade_counts": {
+        "reported_signals_correct": 30,
+        "incorrect_signal_color": 2,
+        "partly_verifiable": 12,
+        "no_resolved_signal_claims": 6,
+        "abstained": 0,
+        "varies_by_repetition": 0
+      },
+      "reported_signal_colors": 348,
+      "reference_confirmed_colors": 288,
+      "resolved_reference_lights": 1124,
+      "reference_verified_precision": 0.8275862068965517,
+      "correct_color_recall": 0.25622775800711745,
+      "contradicted_signal_colors": 8,
+      "unverified_signal_colors": 52,
+      "whole_caption_pass_rate": null,
+      "vehicle_factual_accuracy": null,
+      "vehicle_teacher_agreement": {
+        "attempts": 200,
+        "target_vehicles": 660,
+        "compared_vehicles": 660,
+        "missing_vehicle_clauses": 0,
+        "vehicle_clause_coverage": 1.0,
+        "unscored_vehicle_instances": 28,
+        "unexpected_vehicle_instances": 0,
+        "status_counts": {
+          "agrees": 68,
+          "partly_scored": 20,
+          "disagrees": 108,
+          "unscored": 4
+        },
+        "fields": {
+          "position": {
+            "matching": 572,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.8666666666666667,
+            "matching_over_all_targets": 0.8666666666666667
+          },
+          "risk": {
+            "matching": 604,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.9151515151515152,
+            "matching_over_all_targets": 0.9151515151515152
+          },
+          "ahead_of": {
+            "matching": 604,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.9151515151515152,
+            "matching_over_all_targets": 0.9151515151515152
+          },
+          "position_and_risk": {
+            "matching": 536,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.8121212121212121,
+            "matching_over_all_targets": 0.8121212121212121
+          },
+          "all_vehicle_fields": {
+            "matching": 492,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.7454545454545455,
+            "matching_over_all_targets": 0.7454545454545455
+          }
+        },
+        "confusion": {
+          "position": {
+            "left": {
+              "left": 260,
+              "right": 0,
+              "front": 4,
+              "center": 16,
+              "missing": 0,
+              "invalid": 0
+            },
+            "right": {
+              "left": 0,
+              "right": 92,
+              "front": 0,
+              "center": 20,
+              "missing": 0,
+              "invalid": 0
+            },
+            "front": {
+              "left": 0,
+              "right": 4,
+              "front": 68,
+              "center": 24,
+              "missing": 0,
+              "invalid": 0
+            },
+            "center": {
+              "left": 12,
+              "right": 4,
+              "front": 4,
+              "center": 152,
+              "missing": 0,
+              "invalid": 0
+            }
+          },
+          "risk": {
+            "none": {
+              "none": 436,
+              "merge": 12,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "merge": {
+              "none": 24,
+              "merge": 108,
+              "ram": 4,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "ram": {
+              "none": 16,
+              "merge": 0,
+              "ram": 60,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "proximity": {
+              "none": 0,
+              "merge": 0,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "relative_order": {
+          "expected_relations": 56,
+          "reported_scorable_relations": 0,
+          "matching_relations": 0,
+          "precision": null,
+          "recall": 0.0
+        },
+        "size_flags": {
+          "expected_flags": 212,
+          "reported_scorable_flags": 184,
+          "matching_flags": 168,
+          "precision": 0.9130434782608695,
+          "recall": 0.7924528301886793
+        },
+        "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+        "vehicle_factual_accuracy": null,
+        "unique_scenes": 50,
+        "unique_scorable_vehicle_instances": 165,
+        "unique_scene_status_counts": {
+          "agrees": 17,
+          "partly_scored": 5,
+          "disagrees": 27,
+          "unscored": 1
+        },
+        "per_repetition": {
+          "1": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "partly_scored": 5,
+              "disagrees": 27,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 143,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8666666666666667,
+                "matching_over_all_targets": 0.8666666666666667
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 123,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7454545454545455,
+                "matching_over_all_targets": 0.7454545454545455
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 23,
+                  "front": 0,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 17,
+                  "center": 6,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 3,
+                  "right": 1,
+                  "front": 1,
+                  "center": 38,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 6,
+                  "merge": 27,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 46,
+              "matching_flags": 42,
+              "precision": 0.9130434782608695,
+              "recall": 0.7924528301886793
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "2": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "partly_scored": 5,
+              "disagrees": 27,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 143,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8666666666666667,
+                "matching_over_all_targets": 0.8666666666666667
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 123,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7454545454545455,
+                "matching_over_all_targets": 0.7454545454545455
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 23,
+                  "front": 0,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 17,
+                  "center": 6,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 3,
+                  "right": 1,
+                  "front": 1,
+                  "center": 38,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 6,
+                  "merge": 27,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 46,
+              "matching_flags": 42,
+              "precision": 0.9130434782608695,
+              "recall": 0.7924528301886793
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "3": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "partly_scored": 5,
+              "disagrees": 27,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 143,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8666666666666667,
+                "matching_over_all_targets": 0.8666666666666667
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 123,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7454545454545455,
+                "matching_over_all_targets": 0.7454545454545455
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 23,
+                  "front": 0,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 17,
+                  "center": 6,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 3,
+                  "right": 1,
+                  "front": 1,
+                  "center": 38,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 6,
+                  "merge": 27,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 46,
+              "matching_flags": 42,
+              "precision": 0.9130434782608695,
+              "recall": 0.7924528301886793
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "4": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 17,
+              "partly_scored": 5,
+              "disagrees": 27,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 143,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8666666666666667,
+                "matching_over_all_targets": 0.8666666666666667
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8121212121212121,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 123,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7454545454545455,
+                "matching_over_all_targets": 0.7454545454545455
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 23,
+                  "front": 0,
+                  "center": 5,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 17,
+                  "center": 6,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 3,
+                  "right": 1,
+                  "front": 1,
+                  "center": 38,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 109,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 6,
+                  "merge": 27,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 46,
+              "matching_flags": 42,
+              "precision": 0.9130434782608695,
+              "recall": 0.7924528301886793
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          }
+        }
+      }
+    },
+    "adaptive": {
+      "attempts": 200,
+      "unique_scenes": 50,
+      "caption_grade_counts": {
+        "reported_signals_correct": 104,
+        "incorrect_signal_color": 8,
+        "partly_verifiable": 48,
+        "no_resolved_signal_claims": 24,
+        "abstained": 16
+      },
+      "unique_scene_grade_counts": {
+        "reported_signals_correct": 26,
+        "incorrect_signal_color": 2,
+        "partly_verifiable": 12,
+        "no_resolved_signal_claims": 6,
+        "abstained": 4,
+        "varies_by_repetition": 0
+      },
+      "reported_signal_colors": 324,
+      "reference_confirmed_colors": 264,
+      "resolved_reference_lights": 1124,
+      "reference_verified_precision": 0.8148148148148148,
+      "correct_color_recall": 0.23487544483985764,
+      "contradicted_signal_colors": 8,
+      "unverified_signal_colors": 52,
+      "whole_caption_pass_rate": null,
+      "vehicle_factual_accuracy": null,
+      "vehicle_teacher_agreement": {
+        "attempts": 200,
+        "target_vehicles": 660,
+        "compared_vehicles": 644,
+        "missing_vehicle_clauses": 16,
+        "vehicle_clause_coverage": 0.9757575757575757,
+        "unscored_vehicle_instances": 28,
+        "unexpected_vehicle_instances": 0,
+        "status_counts": {
+          "abstained": 16,
+          "partly_scored": 12,
+          "agrees": 69,
+          "disagrees": 103
+        },
+        "fields": {
+          "position": {
+            "matching": 568,
+            "compared": 644,
+            "targets": 660,
+            "published_agreement": 0.8819875776397516,
+            "matching_over_all_targets": 0.8606060606060606
+          },
+          "risk": {
+            "matching": 589,
+            "compared": 644,
+            "targets": 660,
+            "published_agreement": 0.9145962732919255,
+            "matching_over_all_targets": 0.8924242424242425
+          },
+          "ahead_of": {
+            "matching": 588,
+            "compared": 644,
+            "targets": 660,
+            "published_agreement": 0.9130434782608695,
+            "matching_over_all_targets": 0.8909090909090909
+          },
+          "position_and_risk": {
+            "matching": 533,
+            "compared": 644,
+            "targets": 660,
+            "published_agreement": 0.827639751552795,
+            "matching_over_all_targets": 0.8075757575757576
+          },
+          "all_vehicle_fields": {
+            "matching": 493,
+            "compared": 644,
+            "targets": 660,
+            "published_agreement": 0.765527950310559,
+            "matching_over_all_targets": 0.746969696969697
+          }
+        },
+        "confusion": {
+          "position": {
+            "left": {
+              "left": 256,
+              "right": 0,
+              "front": 4,
+              "center": 16,
+              "missing": 4,
+              "invalid": 0
+            },
+            "right": {
+              "left": 0,
+              "right": 88,
+              "front": 0,
+              "center": 12,
+              "missing": 12,
+              "invalid": 0
+            },
+            "front": {
+              "left": 0,
+              "right": 4,
+              "front": 64,
+              "center": 28,
+              "missing": 0,
+              "invalid": 0
+            },
+            "center": {
+              "left": 4,
+              "right": 4,
+              "front": 4,
+              "center": 160,
+              "missing": 0,
+              "invalid": 0
+            }
+          },
+          "risk": {
+            "none": {
+              "none": 417,
+              "merge": 15,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 16,
+              "invalid": 0
+            },
+            "merge": {
+              "none": 20,
+              "merge": 112,
+              "ram": 4,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "ram": {
+              "none": 16,
+              "merge": 0,
+              "ram": 60,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "proximity": {
+              "none": 0,
+              "merge": 0,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "relative_order": {
+          "expected_relations": 56,
+          "reported_scorable_relations": 0,
+          "matching_relations": 0,
+          "precision": null,
+          "recall": 0.0
+        },
+        "size_flags": {
+          "expected_flags": 212,
+          "reported_scorable_flags": 191,
+          "matching_flags": 172,
+          "precision": 0.900523560209424,
+          "recall": 0.8113207547169812
+        },
+        "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+        "vehicle_factual_accuracy": null,
+        "unique_scenes": 50,
+        "unique_scorable_vehicle_instances": 165,
+        "unique_scene_status_counts": {
+          "abstained": 4,
+          "partly_scored": 3,
+          "agrees": 17,
+          "disagrees": 25,
+          "varies_by_repetition": 1
+        },
+        "per_repetition": {
+          "1": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 161,
+            "missing_vehicle_clauses": 4,
+            "vehicle_clause_coverage": 0.9757575757575757,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "abstained": 4,
+              "partly_scored": 3,
+              "agrees": 17,
+              "disagrees": 26
+            },
+            "fields": {
+              "position": {
+                "matching": 142,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8819875776397516,
+                "matching_over_all_targets": 0.8606060606060606
+              },
+              "risk": {
+                "matching": 147,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9130434782608695,
+                "matching_over_all_targets": 0.8909090909090909
+              },
+              "ahead_of": {
+                "matching": 147,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9130434782608695,
+                "matching_over_all_targets": 0.8909090909090909
+              },
+              "position_and_risk": {
+                "matching": 133,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8260869565217391,
+                "matching_over_all_targets": 0.806060606060606
+              },
+              "all_vehicle_fields": {
+                "matching": 123,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.7639751552795031,
+                "matching_over_all_targets": 0.7454545454545455
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 64,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 1,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 22,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 3,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 104,
+                  "merge": 4,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 4,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 48,
+              "matching_flags": 43,
+              "precision": 0.8958333333333334,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "2": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 161,
+            "missing_vehicle_clauses": 4,
+            "vehicle_clause_coverage": 0.9757575757575757,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "abstained": 4,
+              "partly_scored": 3,
+              "agrees": 17,
+              "disagrees": 26
+            },
+            "fields": {
+              "position": {
+                "matching": 142,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8819875776397516,
+                "matching_over_all_targets": 0.8606060606060606
+              },
+              "risk": {
+                "matching": 147,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9130434782608695,
+                "matching_over_all_targets": 0.8909090909090909
+              },
+              "ahead_of": {
+                "matching": 147,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9130434782608695,
+                "matching_over_all_targets": 0.8909090909090909
+              },
+              "position_and_risk": {
+                "matching": 133,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8260869565217391,
+                "matching_over_all_targets": 0.806060606060606
+              },
+              "all_vehicle_fields": {
+                "matching": 123,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.7639751552795031,
+                "matching_over_all_targets": 0.7454545454545455
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 64,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 1,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 22,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 3,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 104,
+                  "merge": 4,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 4,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 48,
+              "matching_flags": 43,
+              "precision": 0.8958333333333334,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "3": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 161,
+            "missing_vehicle_clauses": 4,
+            "vehicle_clause_coverage": 0.9757575757575757,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "abstained": 4,
+              "partly_scored": 3,
+              "agrees": 17,
+              "disagrees": 26
+            },
+            "fields": {
+              "position": {
+                "matching": 142,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8819875776397516,
+                "matching_over_all_targets": 0.8606060606060606
+              },
+              "risk": {
+                "matching": 147,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9130434782608695,
+                "matching_over_all_targets": 0.8909090909090909
+              },
+              "ahead_of": {
+                "matching": 147,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9130434782608695,
+                "matching_over_all_targets": 0.8909090909090909
+              },
+              "position_and_risk": {
+                "matching": 133,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8260869565217391,
+                "matching_over_all_targets": 0.806060606060606
+              },
+              "all_vehicle_fields": {
+                "matching": 123,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.7639751552795031,
+                "matching_over_all_targets": 0.7454545454545455
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 64,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 1,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 22,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 3,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 104,
+                  "merge": 4,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 4,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 48,
+              "matching_flags": 43,
+              "precision": 0.8958333333333334,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "4": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 161,
+            "missing_vehicle_clauses": 4,
+            "vehicle_clause_coverage": 0.9757575757575757,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "abstained": 4,
+              "partly_scored": 3,
+              "agrees": 18,
+              "disagrees": 25
+            },
+            "fields": {
+              "position": {
+                "matching": 142,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8819875776397516,
+                "matching_over_all_targets": 0.8606060606060606
+              },
+              "risk": {
+                "matching": 148,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9192546583850931,
+                "matching_over_all_targets": 0.896969696969697
+              },
+              "ahead_of": {
+                "matching": 147,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.9130434782608695,
+                "matching_over_all_targets": 0.8909090909090909
+              },
+              "position_and_risk": {
+                "matching": 134,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.8322981366459627,
+                "matching_over_all_targets": 0.8121212121212121
+              },
+              "all_vehicle_fields": {
+                "matching": 124,
+                "compared": 161,
+                "targets": 165,
+                "published_agreement": 0.7701863354037267,
+                "matching_over_all_targets": 0.7515151515151515
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 64,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 1,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 22,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 3,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 105,
+                  "merge": 3,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 4,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 47,
+              "matching_flags": 43,
+              "precision": 0.9148936170212766,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          }
+        }
+      }
+    },
+    "adaptive_without_quality": {
+      "attempts": 200,
+      "unique_scenes": 50,
+      "caption_grade_counts": {
+        "reported_signals_correct": 120,
+        "incorrect_signal_color": 8,
+        "partly_verifiable": 48,
+        "no_resolved_signal_claims": 24,
+        "abstained": 0
+      },
+      "unique_scene_grade_counts": {
+        "reported_signals_correct": 30,
+        "incorrect_signal_color": 2,
+        "partly_verifiable": 12,
+        "no_resolved_signal_claims": 6,
+        "abstained": 0,
+        "varies_by_repetition": 0
+      },
+      "reported_signal_colors": 348,
+      "reference_confirmed_colors": 288,
+      "resolved_reference_lights": 1124,
+      "reference_verified_precision": 0.8275862068965517,
+      "correct_color_recall": 0.25622775800711745,
+      "contradicted_signal_colors": 8,
+      "unverified_signal_colors": 52,
+      "whole_caption_pass_rate": null,
+      "vehicle_factual_accuracy": null,
+      "vehicle_teacher_agreement": {
+        "attempts": 200,
+        "target_vehicles": 660,
+        "compared_vehicles": 660,
+        "missing_vehicle_clauses": 0,
+        "vehicle_clause_coverage": 1.0,
+        "unscored_vehicle_instances": 28,
+        "unexpected_vehicle_instances": 0,
+        "status_counts": {
+          "agrees": 72,
+          "partly_scored": 20,
+          "disagrees": 104,
+          "unscored": 4
+        },
+        "fields": {
+          "position": {
+            "matching": 584,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.8848484848484849,
+            "matching_over_all_targets": 0.8848484848484849
+          },
+          "risk": {
+            "matching": 604,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.9151515151515152,
+            "matching_over_all_targets": 0.9151515151515152
+          },
+          "ahead_of": {
+            "matching": 604,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.9151515151515152,
+            "matching_over_all_targets": 0.9151515151515152
+          },
+          "position_and_risk": {
+            "matching": 548,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.8303030303030303,
+            "matching_over_all_targets": 0.8303030303030303
+          },
+          "all_vehicle_fields": {
+            "matching": 508,
+            "compared": 660,
+            "targets": 660,
+            "published_agreement": 0.7696969696969697,
+            "matching_over_all_targets": 0.7696969696969697
+          }
+        },
+        "confusion": {
+          "position": {
+            "left": {
+              "left": 260,
+              "right": 0,
+              "front": 4,
+              "center": 16,
+              "missing": 0,
+              "invalid": 0
+            },
+            "right": {
+              "left": 0,
+              "right": 100,
+              "front": 0,
+              "center": 12,
+              "missing": 0,
+              "invalid": 0
+            },
+            "front": {
+              "left": 0,
+              "right": 4,
+              "front": 64,
+              "center": 28,
+              "missing": 0,
+              "invalid": 0
+            },
+            "center": {
+              "left": 4,
+              "right": 4,
+              "front": 4,
+              "center": 160,
+              "missing": 0,
+              "invalid": 0
+            }
+          },
+          "risk": {
+            "none": {
+              "none": 432,
+              "merge": 16,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "merge": {
+              "none": 20,
+              "merge": 112,
+              "ram": 4,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "ram": {
+              "none": 16,
+              "merge": 0,
+              "ram": 60,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "proximity": {
+              "none": 0,
+              "merge": 0,
+              "ram": 0,
+              "proximity": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "relative_order": {
+          "expected_relations": 56,
+          "reported_scorable_relations": 0,
+          "matching_relations": 0,
+          "precision": null,
+          "recall": 0.0
+        },
+        "size_flags": {
+          "expected_flags": 212,
+          "reported_scorable_flags": 192,
+          "matching_flags": 172,
+          "precision": 0.8958333333333334,
+          "recall": 0.8113207547169812
+        },
+        "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+        "vehicle_factual_accuracy": null,
+        "unique_scenes": 50,
+        "unique_scorable_vehicle_instances": 165,
+        "unique_scene_status_counts": {
+          "agrees": 18,
+          "partly_scored": 5,
+          "disagrees": 26,
+          "unscored": 1
+        },
+        "per_repetition": {
+          "1": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 18,
+              "partly_scored": 5,
+              "disagrees": 26,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 146,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8848484848484849,
+                "matching_over_all_targets": 0.8848484848484849
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 137,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8303030303030303,
+                "matching_over_all_targets": 0.8303030303030303
+              },
+              "all_vehicle_fields": {
+                "matching": 127,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7696969696969697,
+                "matching_over_all_targets": 0.7696969696969697
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 25,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 108,
+                  "merge": 4,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 48,
+              "matching_flags": 43,
+              "precision": 0.8958333333333334,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "2": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 18,
+              "partly_scored": 5,
+              "disagrees": 26,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 146,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8848484848484849,
+                "matching_over_all_targets": 0.8848484848484849
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 137,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8303030303030303,
+                "matching_over_all_targets": 0.8303030303030303
+              },
+              "all_vehicle_fields": {
+                "matching": 127,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7696969696969697,
+                "matching_over_all_targets": 0.7696969696969697
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 25,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 108,
+                  "merge": 4,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 48,
+              "matching_flags": 43,
+              "precision": 0.8958333333333334,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "3": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 18,
+              "partly_scored": 5,
+              "disagrees": 26,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 146,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8848484848484849,
+                "matching_over_all_targets": 0.8848484848484849
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 137,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8303030303030303,
+                "matching_over_all_targets": 0.8303030303030303
+              },
+              "all_vehicle_fields": {
+                "matching": 127,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7696969696969697,
+                "matching_over_all_targets": 0.7696969696969697
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 25,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 108,
+                  "merge": 4,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 48,
+              "matching_flags": 43,
+              "precision": 0.8958333333333334,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          },
+          "4": {
+            "attempts": 50,
+            "target_vehicles": 165,
+            "compared_vehicles": 165,
+            "missing_vehicle_clauses": 0,
+            "vehicle_clause_coverage": 1.0,
+            "unscored_vehicle_instances": 7,
+            "unexpected_vehicle_instances": 0,
+            "status_counts": {
+              "agrees": 18,
+              "partly_scored": 5,
+              "disagrees": 26,
+              "unscored": 1
+            },
+            "fields": {
+              "position": {
+                "matching": 146,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8848484848484849,
+                "matching_over_all_targets": 0.8848484848484849
+              },
+              "risk": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "ahead_of": {
+                "matching": 151,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.9151515151515152,
+                "matching_over_all_targets": 0.9151515151515152
+              },
+              "position_and_risk": {
+                "matching": 137,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.8303030303030303,
+                "matching_over_all_targets": 0.8303030303030303
+              },
+              "all_vehicle_fields": {
+                "matching": 127,
+                "compared": 165,
+                "targets": 165,
+                "published_agreement": 0.7696969696969697,
+                "matching_over_all_targets": 0.7696969696969697
+              }
+            },
+            "confusion": {
+              "position": {
+                "left": {
+                  "left": 65,
+                  "right": 0,
+                  "front": 1,
+                  "center": 4,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "right": {
+                  "left": 0,
+                  "right": 25,
+                  "front": 0,
+                  "center": 3,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "front": {
+                  "left": 0,
+                  "right": 1,
+                  "front": 16,
+                  "center": 7,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "center": {
+                  "left": 1,
+                  "right": 1,
+                  "front": 1,
+                  "center": 40,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              },
+              "risk": {
+                "none": {
+                  "none": 108,
+                  "merge": 4,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "merge": {
+                  "none": 5,
+                  "merge": 28,
+                  "ram": 1,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "ram": {
+                  "none": 4,
+                  "merge": 0,
+                  "ram": 15,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                },
+                "proximity": {
+                  "none": 0,
+                  "merge": 0,
+                  "ram": 0,
+                  "proximity": 0,
+                  "missing": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "relative_order": {
+              "expected_relations": 14,
+              "reported_scorable_relations": 0,
+              "matching_relations": 0,
+              "precision": null,
+              "recall": 0.0
+            },
+            "size_flags": {
+              "expected_flags": 53,
+              "reported_scorable_flags": 48,
+              "matching_flags": 43,
+              "precision": 0.8958333333333334,
+              "recall": 0.8113207547169812
+            },
+            "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+            "vehicle_factual_accuracy": null
+          }
+        }
+      }
+    }
+  },
+  "rubric": {
+    "reported_signals_correct": "Reported signal colors match",
+    "incorrect_signal_color": "Incorrect signal color",
+    "partly_verifiable": "Unverified signal claim",
+    "no_resolved_signal_claims": "No resolved signal claims",
+    "abstained": "Abstained"
+  },
+  "scope": "Prototype evaluation on fifty scenes. Automatic grading verifies traffic light claims against independent DTLD annotations. Vehicle positions, size flags and ordering are scored for agreement with automatic training annotations. Independent vehicle and whole caption correctness remain unverified.",
+  "method": "Match published resolved traffic light claims to independent DTLD reference boxes at IoU 0.3. Compare the matched signal states. Unknown reference states and unmatched detections remain unverified. Missed and withheld reference lights remain in recall denominators. A contradicted signal claim fails that labelled fact. No complete caption receives an automatic factual pass without independent vehicle references.",
+  "quality_calibration_scenes": 50,
+  "human_review_files_modified": false,
+  "vehicle_grading": {
+    "meaning": "Agreement with automatic training annotations on the saved detector boxes. This checks learned vehicle descriptions against the geometry teacher. It does not independently verify detection, traffic flow or collision risk.",
+    "annotation_settings_sha256": "fb1f239caed267979447223bf9175e77e0ad32d8b33a9a44a41f17b053eb0fdb",
+    "annotation_settings": {
+      "minimum_height_fraction": 0.08,
+      "minimum_area_fraction": 0.002,
+      "risk_height_fraction": 0.2,
+      "center_left_fraction": 0.4,
+      "center_right_fraction": 0.6,
+      "relative_bottom_margin": 0.04,
+      "relative_height_ratio": 0.85,
+      "minimum_horizontal_overlap": 0.25,
+      "minimum_front_height_fraction": 0.12,
+      "minimum_front_bottom_fraction": 0.52,
+      "vanishing_point_y": 0.33,
+      "perspective_alignment_fraction": 0.35,
+      "border_margin_fraction": 0.002,
+      "exclude_ego_vehicle": true,
+      "ego_minimum_width_fraction": 0.9,
+      "ego_minimum_top_fraction": 0.35,
+      "ego_minimum_bottom_fraction": 0.95
+    },
+    "geometry_version": 2,
+    "alignment_iou": 0.5,
+    "vehicle_limit_per_caption": 4,
+    "scoring_unit": "Saved vehicle clauses across four measured repetitions of fifty images. Repetitions are not independent scenes. Per repetition summaries are retained.",
+    "coverage": "Published agreement excludes withheld clauses. Matching over all targets counts withheld clauses as missing. Boxes outside the original annotation filter are unscored.",
+    "relative_order": "The ahead of field includes zero for no relation. Positive relation precision and recall are also reported.",
+    "source_sha256": {
+      "nearby_map.py": "d8da199d7233f6a3f239d63f4e5124d5d67ef27c70df5a8f28e687222352358b",
+      "journal_grounded_training.py": "22738bbd02e2b839825a2d59e239f2cf2da7d22321da883c0231eeeb21214a17",
+      "journal_grounding.py": "c5c8b2394a6be43f6467053686f35f659ac0b71c91b2fd094437dcd5d5f8714d",
+      "vehicle_grading.py": "f5f2cf5adbf28d72c28b3abfb63fc658e399c517cf6b2ab2918d1577eddc0387"
+    },
+    "checks_sha256": "0fe2c23f8bd74736bf7ae6e4eb307f8fef6a17c3c676a4c0ff3616e2a0cc1e72"
+  }
+}
